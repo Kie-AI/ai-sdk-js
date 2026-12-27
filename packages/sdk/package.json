@@ -1,0 +1,41 @@
+{
+  "name": "@kie-ai/sdk",
+  "version": "0.1.0",
+  "description": "Official zero-dependency JavaScript/TypeScript SDK for Kie.ai: async video, image, audio, and music tasks (submit/poll/run) plus native OpenAI & Anthropic chat wrappers.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "kie-ai",
+    "ai-video-api",
+    "kling-4-5",
+    "veo-3-1",
+    "wan-3-0",
+    "nano-banana-3",
+    "seedream-5-5",
+    "claude-opus-5-6",
+    "gpt-6-3-astra",
+    "multimodal-api"
+  ],
+  "homepage": "https://docs.kie.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kie-AI/kie-sdk-js.git",
+    "directory": "packages/sdk"
+  },
+  "license": "MIT"
+}
